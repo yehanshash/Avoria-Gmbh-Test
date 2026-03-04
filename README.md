@@ -204,8 +204,4 @@ You have successfully:
 
 ## 👨‍💻 Author
 
-**Your Name Here**
-
----
-
-## ⭐ If this project helped you, give it a star!
+**Yehan Shashmitha**
